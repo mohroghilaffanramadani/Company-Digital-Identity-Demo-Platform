@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolusi - Solusi Digital untuk Bisnis Anda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="nav-brand">
+                    <div class="brand-logo">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <span class="brand-name">TechSolusi</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="nav-menu-desktop">
+                    <a href="#home" class="nav-link active">Beranda</a>
+                    <a href="#tentang" class="nav-link">Tentang</a>
+                    <a href="#layanan" class="nav-link">Layanan</a>
+                    <a href="#email" class="nav-link">Email Bisnis</a>
+                    <a href="#pembayaran" class="nav-link">Pembayaran</a>
+                    <a href="#kontak" class="nav-link">Kontak</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="mobile-menu-button">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <!-- CTA Button Desktop -->
+                <div class="nav-cta-desktop">
+                    <button onclick="showCheckoutModal()" class="btn-primary">
+                        Pesan Sekarang
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu hidden">
+                <div class="mobile-menu-content">
+                    <a href="#home" class="mobile-nav-link active">Beranda</a>
+                    <a href="#tentang" class="mobile-nav-link">Tentang Kami</a>
+                    <a href="#layanan" class="mobile-nav-link">Layanan</a>
+                    <a href="#email" class="mobile-nav-link">Email Bisnis</a>
+                    <a href="#pembayaran" class="mobile-nav-link">Pembayaran</a>
+                    <a href="#kontak" class="mobile-nav-link">Kontak</a>
+                    <button onclick="showCheckoutModal()" class="btn-primary mobile-cta">
+                        Pesan Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Solusi Digital untuk <span class="highlight">Masa Depan Bisnis</span> Anda
+                    </h1>
+                    <p class="hero-description">
+                        TechSolusi membantu perusahaan mengembangkan identitas digital yang profesional, dari website hingga sistem pembayaran terintegrasi.
+                    </p>
+                    <div class="hero-buttons">
+                        <button onclick="scrollToSection('layanan')" class="btn-hero-primary">
+                            Lihat Layanan
+                        </button>
+                        <button onclick="scrollToSection('kontak')" class="btn-hero-secondary">
+                            Hubungi Kami
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <h3>Dashboard Demo</h3>
+                        </div>
+                        <div class="dashboard-content">
+                            <div class="dashboard-item">
+                                <div class="dashboard-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="dashboard-text">
+                                    <p class="item-title">Website Profesional</p>
+                                    <p class="item-subtitle">Responsif & Modern</p>
+                                </div>
+                            </div>
+                            <div class="dashboard-item">
+                                <div class="dashboard-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="dashboard-text">
+                                    <p class="item-title">Email Bisnis</p>
+                                    <p class="item-subtitle">admin@perusahaan.com</p>
+                                </div>
+                            </div>
+                            <div class="dashboard-item">
+                                <div class="dashboard-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="dashboard-text">
+                                    <p class="item-title">Sistem Pembayaran</p>
+                                    <p class="item-subtitle">Terintegrasi & Aman</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang TechSolusi</h2>
+                <p class="section-subtitle">Partner Digital Terpercaya untuk Bisnis Anda</p>
+            </div>
+            <div class="about-content">
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="about-card-header">
+                            <i class="fas fa-rocket"></i>
+                            <h3>Visi Kami</h3>
+                        </div>
+                        <p>Menjadi penyedia solusi digital terdepan di Indonesia yang membantu UMKM dan perusahaan berkembang di era digital.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-header">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Misi Kami</h3>
+                        </div>
+                        <p>Menyediakan layanan digital yang terjangkau, berkualitas, dan mudah digunakan untuk semua kalangan bisnis.</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Mengapa Memilih Kami?</h3>
+                    <p>Dengan pengalaman lebih dari 5 tahun di industri teknologi, kami telah membantu 200+ perusahaan membangun identitas digital mereka.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Klien</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Kepuasan</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="layanan" class="section services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Layanan Kami</h2>
+                <p class="section-subtitle">Solusi Lengkap untuk Kebutuhan Digital Bisnis Anda</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Website Development</h3>
+                    <p>Pembuatan website responsif dan modern untuk perusahaan, portfolio, atau toko online.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Desain Custom</li>
+                        <li><i class="fas fa-check"></i> Responsif Mobile</li>
+                        <li><i class="fas fa-check"></i> SEO Friendly</li>
+                    </ul>
+                    <button onclick="showServiceModal('website')" class="btn-service">
+                        Selengkapnya
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Bisnis</h3>
+                    <p>Setup email profesional dengan domain perusahaan Anda (contoh: admin@perusahaananda.com).</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Gmail Based</li>
+                        <li><i class="fas fa-check"></i> Multi-akun</li>
+                        <li><i class="fas fa-check"></i> Support 24/7</li>
+                    </ul>
+                    <button onclick="showServiceModal('email')" class="btn-service">
+                        Selengkapnya
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Sistem Pembayaran</h3>
+                    <p>Integrasi gateway pembayaran untuk transaksi online yang aman dan terpercaya.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Multi-payment</li>
+                        <li><i class="fas fa-check"></i> Keamanan Data</li>
+                        <li><i class="fas fa-check"></i> Laporan Real-time</li>
+                    </ul>
+                    <button onclick="showServiceModal('payment')" class="btn-service">
+                        Selengkapnya
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Email Simulation -->
+    <section id="email" class="section email-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Email Bisnis Profesional</h2>
+                <p class="section-subtitle">Tampil lebih profesional dengan email perusahaan sendiri</p>
+            </div>
+            <div class="email-demo">
+                <div class="email-config">
+                    <h3>Setup Email dengan Gmail</h3>
+                    <div class="config-steps">
+                        <div class="config-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Beli Domain</h4>
+                                <p>Pilih dan beli domain perusahaan Anda</p>
+                            </div>
+                        </div>
+                        <div class="config-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Konfigurasi MX Records</h4>
+                                <p>Setup DNS records untuk integrasi Gmail</p>
+                            </div>
+                        </div>
+                        <div class="config-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Buat Akun Email</h4>
+                                <p>Buat alamat email: admin@perusahaananda.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="email-preview">
+                    <div class="email-mockup">
+                        <div class="email-header">
+                            <div class="email-sender">
+                                <strong>Admin TechSolusi</strong>
+                                <span>admin@techsolusi.co.id</span>
+                            </div>
+                            <div class="email-time">10:30 AM</div>
+                        </div>
+                        <div class="email-subject">
+                            <h4>Penawaran Kerjasama - TechSolusi</h4>
+                        </div>
+                        <div class="email-body">
+                            <p>Kepada Yth. Client,</p>
+                            <p>Terima kasih telah menghubungi TechSolusi. Kami siap membantu pengembangan digital perusahaan Anda.</p>
+                            <p>Salam,<br>Admin TechSolusi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment System Simulation -->
+    <section id="pembayaran" class="section payment-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sistem Pembayaran</h2>
+                <p class="section-subtitle">Berbagai metode pembayaran untuk kenyamanan Anda</p>
+            </div>
+            <div class="payment-options">
+                <div class="payment-option">
+                    <div class="payment-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>Payment Gateway</h3>
+                    <p>Integrasi dengan Midtrans/Xendit untuk transaksi online yang aman</p>
+                    <button onclick="simulatePayment('gateway')" class="btn-payment">
+                        Coba Demo
+                    </button>
+                </div>
+                
+                <div class="payment-option">
+                    <div class="payment-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Order</h3>
+                    <p>Pesan via WhatsApp dengan konfirmasi langsung dari CS kami</p>
+                    <button onclick="simulatePayment('whatsapp')" class="btn-payment">
+                        Pesan via WhatsApp
+                    </button>
+                </div>
+                
+                <div class="payment-option">
+                    <div class="payment-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Transfer Bank</h3>
+                    <p>Transfer  ke rekening perusahaan dengan konfirmasi manual</p>
+                    <button onclick="simulatePayment('bank')" class="btn-payment">
+                        Lihat Rekening
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <p class="section-subtitle">Siap membantu kebutuhan digital bisnis Anda</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Alamat Kantor</h4>
+                            <p>Jl. Digital No. 123, Jakarta Selatan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telepon</h4>
+                            <p>(021) 1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@techsolusi.co.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Jumat: 09:00 - 17:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Perusahaan">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-contact-submit">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>TechSolusi</span>
+                    </div>
+                    <p>Solusi digital lengkap untuk bisnis modern.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu Cepat</h4>
+                    <a href="#home">Beranda</a>
+                    <a href="#layanan">Layanan</a>
+                    <a href="#pembayaran">Pembayaran</a>
+                    <a href="#kontak">Kontak</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Layanan</h4>
+                    <a href="#layanan">Website Development</a>
+                    <a href="#email">Email Bisnis</a>
+                    <a href="#pembayaran">Payment Gateway</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Berlangganan Newsletter</h4>
+                    <p>Dapatkan tips digital marketing langsung ke email Anda.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Email Anda">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechSolusi. Demo project untuk identitas digital perusahaan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Checkout -->
+    <div id="checkoutModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Simulasi Pemesanan</h3>
+                <button onclick="closeModal()" class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="checkout-steps">
+                    <div class="checkout-step active" id="step1">
+                        <h4>Pilih Layanan</h4>
+                        <div class="service-options">
+                            <div class="service-option">
+                                <input type="radio" name="service" id="website" checked>
+                                <label for="website">
+                                    <strong>Website Development</strong>
+                                    <span>Rp 5.000.000</span>
+                                </label>
+                            </div>
+                            <div class="service-option">
+                                <input type="radio" name="service" id="email">
+                                <label for="email">
+                                    <strong>Email Bisnis</strong>
+                                    <span>Rp 500.000/tahun</span>
+                                </label>
+                            </div>
+                            <div class="service-option">
+                                <input type="radio" name="service" id="payment">
+                                <label for="payment">
+                                    <strong>Payment Gateway</strong>
+                                    <span>Rp 2.500.000</span>
+                                </label>
+                            </div>
+                        </div>
+                        <button onclick="nextStep()" class="btn-next">Lanjutkan</button>
+                    </div>
+                    
+                    <div class="checkout-step hidden" id="step2">
+                        <h4>Pilih Metode Pembayaran</h4>
+                        <div class="payment-methods">
+                            <div class="payment-method" onclick="selectPayment('midtrans')">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Midtrans Gateway</span>
+                            </div>
+                            <div class="payment-method" onclick="selectPayment('whatsapp')">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp Order</span>
+                            </div>
+                            <div class="payment-method" onclick="selectPayment('bank')">
+                                <i class="fas fa-university"></i>
+                                <span>Transfer Bank</span>
+                            </div>
+                        </div>
+                        <button onclick="processPayment()" class="btn-confirm">Konfirmasi Pembayaran</button>
+                    </div>
+                    
+                    <div class="checkout-step hidden" id="step3">
+                        <div class="success-message">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Pesanan Berhasil!</h4>
+                            <p>Terima kasih atas pemesanan Anda. Tim kami akan menghubungi Anda dalam 1x24 jam.</p>
+                            <button onclick="closeModal()" class="btn-finish">Tutup</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
